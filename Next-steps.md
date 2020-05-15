@@ -11,10 +11,10 @@ Existing implementations:
 
 Options:
 1. gradually upgrade Mine
-   [] Fix issues #17
-   [] Publish using HACS #12
-   [] Verify implementation of irrigation controller
-   [] Use official API #9
+   * Fix issues #17
+   * Publish using HACS #12
+   * Verify implementation of irrigation controller
+   * Use official API #9
 
 2. Pick up the work of @grm
    [] Fork his hass component (https://github.com/grm/home-assistant/tree/feature/smart_gardena/homeassistant/components/gardena ) and make it a HACS module
